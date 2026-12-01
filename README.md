@@ -1,23 +1,14 @@
 <p align="center">
-  <img src="./assets/banner.gif" alt="" width="100%" />
+  <img src="./assets/banner.gif" alt="" width="100%" /><img src="./assets/header.svg" alt="Khrisadi" width="100%" />
 </p>
-
-<br />
-
-<div align="center">
-  <h3>Khrisadi</h3>
-  <p><sub>Data science &amp; software. Signal over noise.</sub></p>
-</div>
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-```text
-focus     data science, machine learning, nlp
-builds    pipelines, models, web & ios
-base      indonesia
-```
+<p align="center">
+  <img src="./assets/spec.svg" alt="focus: data science, machine learning, nlp | builds: pipelines, models, web and ios | base: indonesia" width="100%" />
+</p>
 
 <br />
 

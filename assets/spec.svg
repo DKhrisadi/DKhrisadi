@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="136" viewBox="0 0 830 136" fill="none" role="img" aria-label="focus: data science, machine learning, nlp; builds: pipelines, models, web and ios; base: indonesia">
+  <style>
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+    }
+    .hdr-left {
+      font-size: 11px;
+      fill: #6e7681;
+      letter-spacing: 0.03em;
+    }
+    .hdr-right {
+      font-size: 10.5px;
+      fill: #484f58;
+      letter-spacing: 0.06em;
+      text-anchor: end;
+    }
+    .k {
+      font-size: 13px;
+      fill: #6e7681;
+    }
+    .chev {
+      font-size: 13px;
+      fill: #30363d;
+    }
+    .v {
+      font-size: 13px;
+      fill: #8b949e;
+    }
+
+    .dot-core {
+      fill: #8b949e;
+      animation: dot-breathe 3.2s ease-in-out infinite;
+    }
+    .dot-halo {
+      stroke: #8b949e;
+      stroke-width: 1;
+      fill: none;
+      animation: dot-ring 3.2s ease-out infinite;
+      transform-origin: 22px 17px;
+    }
+
+    .border-glint {
+      animation: glint-slide 6.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+    .glass-sweep {
+      animation: sweep-slide 8s ease-in-out infinite;
+    }
+    .scanner {
+      animation: scan-rows 9s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+    }
+
+    .r0-k { animation: key-r0 9s ease-in-out infinite; }
+    .r1-k { animation: key-r1 9s ease-in-out infinite; }
+    .r2-k { animation: key-r2 9s ease-in-out infinite; }
+
+    .r0-c { animation: chev-r0 9s ease-in-out infinite; }
+    .r1-c { animation: chev-r1 9s ease-in-out infinite; }
+    .r2-c { animation: chev-r2 9s ease-in-out infinite; }
+
+    .r0-v { animation: val-r0 9s ease-in-out infinite; }
+    .r1-v { animation: val-r1 9s ease-in-out infinite; }
+    .r2-v { animation: val-r2 9s ease-in-out infinite; }
+
+    @keyframes dot-breathe {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes dot-ring {
+      0% { transform: scale(1); opacity: 0.5; }
+      70%, 100% { transform: scale(2.6); opacity: 0; }
+    }
+
+    @keyframes glint-slide {
+      0%, 18% { transform: translateX(-220px); opacity: 0; }
+      28% { opacity: 0.9; }
+      62% { opacity: 0.9; }
+      74%, 100% { transform: translateX(880px); opacity: 0; }
+    }
+
+    @keyframes sweep-slide {
+      0%, 35% { transform: translateX(-260px); opacity: 0; }
+      45% { opacity: 1; }
+      72% { opacity: 1; }
+      82%, 100% { transform: translateX(960px); opacity: 0; }
+    }
+
+    @keyframes scan-rows {
+      0%, 28% { transform: translateY(0px); }
+      33.3%, 61.3% { transform: translateY(29px); }
+      66.6%, 94.6% { transform: translateY(58px); }
+      100% { transform: translateY(0px); }
+    }
+
+    @keyframes key-r0 {
+      0%, 28% { fill: #b1bac4; }
+      33%, 95% { fill: #6e7681; }
+      100% { fill: #b1bac4; }
+    }
+    @keyframes key-r1 {
+      0%, 29% { fill: #6e7681; }
+      33.5%, 61.3% { fill: #b1bac4; }
+      66%, 100% { fill: #6e7681; }
+    }
+    @keyframes key-r2 {
+      0%, 62% { fill: #6e7681; }
+      66.6%, 94.6% { fill: #b1bac4; }
+      99%, 100% { fill: #6e7681; }
+    }
+
+    @keyframes chev-r0 {
+      0%, 28% { fill: #e6edf3; }
+      33%, 95% { fill: #30363d; }
+      100% { fill: #e6edf3; }
+    }
+    @keyframes chev-r1 {
+      0%, 29% { fill: #30363d; }
+      33.5%, 61.3% { fill: #e6edf3; }
+      66%, 100% { fill: #30363d; }
+    }
+    @keyframes chev-r2 {
+      0%, 62% { fill: #30363d; }
+      66.6%, 94.6% { fill: #e6edf3; }
+      99%, 100% { fill: #30363d; }
+    }
+
+    @keyframes val-r0 {
+      0%, 28% { fill: #f0f6fc; }
+      33%, 95% { fill: #8b949e; }
+      100% { fill: #f0f6fc; }
+    }
+    @keyframes val-r1 {
+      0%, 29% { fill: #8b949e; }
+      33.5%, 61.3% { fill: #f0f6fc; }
+      66%, 100% { fill: #8b949e; }
+    }
+    @keyframes val-r2 {
+      0%, 62% { fill: #8b949e; }
+      66.6%, 94.6% { fill: #f0f6fc; }
+      99%, 100% { fill: #8b949e; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="829" height="135" rx="8" />
+    </clipPath>
+    <linearGradient id="card-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10151c" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+    <linearGradient id="glint-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b949e" stop-opacity="0" />
+      <stop offset="50%" stop-color="#c9d1d9" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#8b949e" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="sweep-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e6edf3" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e6edf3" stop-opacity="0.032" />
+      <stop offset="100%" stop-color="#e6edf3" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="row-pill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1c222b" stop-opacity="0.95" />
+      <stop offset="65%" stop-color="#151a22" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#151a22" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base Obsidian Panel -->
+    <rect x="0.5" y="0.5" width="829" height="135" rx="8" fill="url(#card-bg)" />
+
+    <!-- Subtle Diagonal Moonlight Sheen -->
+    <g class="glass-sweep">
+      <polygon points="0,0 130,0 75,136 -55,136" fill="url(#sweep-grad)" />
+    </g>
+
+    <!-- Header Strip -->
+    <circle cx="22" cy="17" r="2.5" class="dot-halo" />
+    <circle cx="22" cy="17" r="2.5" class="dot-core" />
+    <text x="34" y="20.5" class="mono hdr-left">~/khrisadi</text>
+    <text x="810" y="20.5" class="mono hdr-right">active</text>
+    <line x1="1" y1="33" x2="829" y2="33" stroke="#1b2028" stroke-width="1" />
+
+    <!-- Gliding Active-Row Highlight -->
+    <g class="scanner">
+      <rect x="12" y="41" width="806" height="26" rx="5" fill="url(#row-pill)" />
+      <rect x="12" y="46" width="2" height="16" rx="1" fill="#8b949e" />
+    </g>
+
+    <!-- Spec Rows -->
+    <text x="28" y="58" class="mono k r0-k">focus</text>
+    <text x="102" y="58" class="mono chev r0-c">›</text>
+    <text x="120" y="58" class="mono v r0-v">data science, machine learning, nlp</text>
+
+    <text x="28" y="87" class="mono k r1-k">builds</text>
+    <text x="102" y="87" class="mono chev r1-c">›</text>
+    <text x="120" y="87" class="mono v r1-v">pipelines, models, web &amp; ios</text>
+
+    <text x="28" y="116" class="mono k r2-k">base</text>
+    <text x="102" y="116" class="mono chev r2-c">›</text>
+    <text x="120" y="116" class="mono v r2-v">indonesia</text>
+
+    <!-- Top Border Traveling Silver Glint -->
+    <rect x="0" y="0" width="180" height="1.5" fill="url(#glint-grad)" class="border-glint" />
+  </g>
+
+  <!-- Crisp Outer Hairline Border -->
+  <rect x="0.5" y="0.5" width="829" height="135" rx="8" stroke="#21262d" stroke-width="1" />
+
+  <!-- Subtle Precision Corner Accents -->
+  <path d="M1 12 V8 A7 7 0 0 1 8 1 H12" stroke="#38404a" stroke-width="1.2" stroke-linecap="round" />
+  <path d="M818 1 H822 A7 7 0 0 1 829 8 V12" stroke="#38404a" stroke-width="1.2" stroke-linecap="round" />
+  <path d="M1 124 V128 A7 7 0 0 0 8 135 H12" stroke="#38404a" stroke-width="1.2" stroke-linecap="round" />
+  <path d="M818 135 H822 A7 7 0 0 0 829 128 V124" stroke="#38404a" stroke-width="1.2" stroke-linecap="round" />
+</svg>
